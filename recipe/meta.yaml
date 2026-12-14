@@ -3,7 +3,7 @@
 
 package:
   name: r-lahman
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 48d05d6ffafb977846b14cfb273d2faf21b5519604cbb337792cb3ec8d25dd31
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
